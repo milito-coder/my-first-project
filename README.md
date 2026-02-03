@@ -1,2 +1,3 @@
-# my-first-project
-My first web project
+# My First Web Project
+
+This is my first project on GitHub.
